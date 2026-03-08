@@ -1,0 +1,237 @@
+// let a = "CHARAN CHANDU"
+// let initial1 = 'C'
+// let initial2 = 'A'
+// console.log("this is ", a, "and my initials are ", initial1, "and", initial2)
+// let name = "charan"
+// let name2 = "chandu"
+// let name3 = "chetaan"
+// let name4 = "chaitanya"
+// console.log("my name is ", name, "\nand my friends name is ", name2, "\nand my friends name is ", name3, "\nand my friends name is ", name4)
+// console.log(`hello my name is ${name} \nand my friends name is ${name2} \nand my friends name is ${name3} \nand my friends name is ${name4}`)
+// let a = 100
+// console.log(a)
+// console.log(typeof(a))
+// let b = String(a)
+// console.log(b)
+// console.log(typeof(b))
+
+//  (this is usd to check the data type of the variable a)
+// let a = 100
+// console.log(a)
+// console.log(typeof(a))b
+// let b = String(a)
+// console.log(typeof(b))
+//its a imp topic of geting the data type of the variable and converting it to another data type
+// null //
+
+
+// let a = null
+//     // a = "charan"
+// console.log(a)
+// console.log(typeof(a));
+// let a = 100
+// let b = 100.100
+// console.log((a))
+// console.log(typeof(a))
+// ......................................
+// let x = null;
+// x = "ravi";
+// console.log(x)
+// console.log(typeof(x))
+// diff bw null and undefined is 
+// ................................
+// let a = undefined;
+// console.log(a);
+// console.log(typeof(a))
+// ...............
+// let a = true;
+// console.log(a)
+// console.log(typeof(a))
+// .........
+// let a = String(Boolean());
+// console.log(a);
+// .........
+// let a = (Boolean());
+// console.log(a);
+// .....
+// let a = Number(String(Boolean()));
+// console.log(a);
+// ........
+// let a = String(Boolean(""));
+// console.log(a);
+// ..........
+// let a = String(Boolean("1"));
+// console.log(a);
+
+// .....
+// let a = Number(String(Boolean("1")));
+// console.log(a);
+// // ...,,,,,,
+// let a = Number(Boolean("ravi"));
+// console.log(a);
+// .,,,,,.,,,.
+// let a = String(Number(Boolean("ravi")));
+// console.log(a);
+// ,,,,,,,,,,,...
+// let a = "charan";
+// let x = "gowda"
+// let y = "r"
+// console.log(a.length);
+// console.log(a.charAt(5))
+// console.log(a.concat(" ").concat(x).concat(" ").concat(y))
+// console.log(a.endsWith("n"))
+// console.log(a.includes("hn"))
+// console.log(a.indexOf("a"))
+// console.log(a.lastIndexOf("a"))
+// console.log(a.padEnd(20, "X"))
+// console.log(a.padStart(16, "gowda"))
+// console.log(a.split(""))
+// console.log(a.split("").join("/"))
+// ..,,,,
+//     let a = "charan";
+// let x = "gowda"
+// let y = "r"
+// console.log(a.split("").reverse().join(""))
+// .,,,,,,,,,,,,,,,,,,,,,,
+// let a = "ravishastry"
+// let x = (a.slice(0, 4))
+// let x1 = (a.slice(4, a.length))
+// console.log(a.indexOf("t"))
+// let t = a.slice(8, 11)
+// console.log(t)
+// ,,,,,,,
+// let a = "         ravishastry          "
+// console.log(a.substring(7))
+// let x = (a.toUpperCase())
+// let y = (a.toLowerCase())
+// console.log(x)
+// console.log(y)
+// .,,,,,
+// let a = "         ravishastry          "
+// console.log(a)
+// console.log(a.trimEnd())
+// console.log(a.trimStart())
+// console.log(a.trim())
+// ,,,,,,,,,,
+// let a = "ravishastry"
+// let addrees = " banglore"
+// let company = "dheecoding lab"
+// let half = (a.length / 2);
+// let result = a.substring(0, a.length / 2) + addrees + company + a.substring(a.length / 2) + company;
+// let final = result.repeat(5);
+// let cap = final.
+// console.log(cap);
+
+// console.log(final);
+// ,,,,,,,,,,,,,
+// .,,,,,,,,,,,numbers 
+// let a = 100.44444;
+// console.log(a);
+// console.log(a.toFixed(10));
+// console.log(a.toExponential());
+// console.log(a.toPrecision(7));
+// console.log(a.toString())
+// ,,,,,,,,,,
+// ,,,,,Math,,methods,,,,,
+
+// console.log(Math.abs(-1000));
+// console.log(Math.cbrt(8));
+// console.log(Math.sqrt(9));
+// console.log(Math.ceil(101.01));
+// console.log(Math.floor(101.1));
+// console.log(Math.max(1, 2, 3, 4, 5, 6, 7, 8, 9, 10));
+// console.log(Math.min(1, 2, 3, 4, 5, 6, 7, 8, 9, 10));
+// console.log(Math.ceil(Math.random() * 100));
+// ,,,,,,,,,,,,,,,,,,,,,,,,
+// ,,,,,,,datemethods,,,,,
+// let date = new Date();
+// console.log(date);
+// console.log(date.getDate(), "today date");
+// console.log(date.getMonth(), "month")
+// console.log(date.getDay(), "day")
+// console.log(date.getFullYear(), "full year")
+// console.log(date.getHours(), "hours")
+// console.log(date.getMinutes(), "minutes")
+// console.log(date.getSeconds(), "seconds")
+// console.log(date.getMilliseconds(), "milliseconds")
+// console.log(date.toDateString(), "complete date")
+
+
+
+
+
+
+// .,,,,,,,,,,,,,,,,,,,,,operators,,,,,,,,,,,,//
+// let a = 10
+// let b = 5
+// console.log(a + b)
+// console.log(a - b)
+// console.log(a * b)
+// console.log(a / b)
+// console.log(a ** b)
+
+// ,,,,,,//
+// let a = "charan"
+// let b = 5
+// console.log(a + b)
+// console.log(a - b)
+// console.log(a * b)
+// console.log(a / b)
+// console.log(a ** b)
+// ,,,,,,,,,,
+
+// ,,,,,,,arthematic operators,,
+// let a = "charan"
+// let b = "gowda"
+// console.log(a + b)
+// console.log(a - b)
+// console.log(a * b)
+// console.log(a / b)
+// console.log(a ** b)
+// ,,,,,,,,,.
+// let a = 100;
+
+// console.log(++a)
+// console.log(a++)
+// console.log(++a)
+
+// let b = 100;
+
+// console.log(++b)
+// console.log(b++)
+// console.log(++b)
+
+// ,,,,,,,assignment opperators,,,,
+// let a = 10;
+// let b = 5;
+// console.log(a = b)
+// console.log(a += b) // a=a+b
+// console.log(a -= b)
+// console.log(a *= b)
+// console.log(a /= b)
+// console.log(a %= b)
+// console.log(a **= b)
+// ,,,,,,,,,,////
+
+
+// ,,,,,comparision opertatrs,,,,,,//
+
+// let a = 100;
+// let b = 200;
+// console.log(a < b)
+// console.log(a > b)
+// console.log(a <= b)
+// console.log(a > +b)
+// console.log(a != b)
+// console.log(a == b).
+
+
+// let a = "200";
+// let b = 200;
+// console.log(a < b)
+// console.log(a > b)
+// console.log(a <= b)
+// console.log(a > +b)
+// console.log(a != b)
+// console.log(a == b)
+// console.log(a === b) // checks the data types///
